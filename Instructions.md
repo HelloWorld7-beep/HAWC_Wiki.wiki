@@ -18,6 +18,9 @@
 
 6. **Place your scripts in the `bash_scripts` folder.**  
    - Ensure all your workflow scripts are located in the `bash_scripts` directory, as shown in the directory structure example below.
+7. **Modify your scripts**  
+   - Review each of your scripts to ensure that all input and output file paths match the directory structure shown below. For example, each script's output should be placed within its designated subfolder (e.g., `/output/A_output`). This organizational structure helps maintain clarity and makes your workflow easier to follow and troubleshoot.
+
 # Structure
 
 Our template is organized into six main folders, each serving a specific purpose in the workflow:
