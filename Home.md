@@ -1,4 +1,4 @@
-# What is `Some Name`
+# What is `Some Name (SN)`
 SN is a template for creating your own bioinformatics workflows to be used with High Performance Computing (HPC). 
 Currently, more and more research in biological fields is being done in silico rather than experimentally. Therefore it is extremely important for workflows to have a system for consolidation and management, to ensure reproducibility.
 
