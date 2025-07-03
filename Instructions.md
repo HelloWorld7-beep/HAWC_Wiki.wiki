@@ -1,25 +1,59 @@
-# Overall Steps
+# Overall Steps: Example Usage with Genome Assembly Workflow
 
-1. **Write your Bash scripts.**  
-   - Begin by creating your workflow scripts. See the example here: `(Add link to example_workflow later)`.
-   - Divide your workflow into separate scripts, with each script handling a specific step. Users will run each script individually.
+Below is a step-by-step guide for setting up and using this workflow, using genome assembly as an example `(ADD LINK to example_workflow)`. Follow these steps to ensure your workflow is organized, reproducible, and easy to use.
 
-2. **Fill in the Excel template.**  
-   - Use the provided Excel template to organize your workflow steps. See the instructions below for details on how to complete the template.
+---
 
-3. **Transfer the completed Excel spreadsheet to the configs folder using SFTP.**  
-   - Follow these [SFTP Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-sftp) to upload your modified spreadsheet to the `configs` directory.
+1. **Organize and Write Your Bash Scripts**  
+   - Break your entire analysis pipeline into logical steps (ex. steps A through H).
+   - Write a separate Bash script for each step. See the example here: `(Add link to example_workflow later)`.
+   - Place each script in the `scripts/bash_scripts` folder.
+   - *Tip:* If you already have scripts from a bioinformatics pipeline, you can copy them here and adapt them to fit this workflow's structure.
 
-4. **Rename your Bash scripts to match the script names specified in the Excel spreadsheet.**  
-   - For example: `A_some_script.sh`, `B_some_script.sh`, etc.
+2. **Fill in the Excel Template (Workflow_Config.xlsx)**  
+   - Open the `Workflow_Config.xlsx` file located in the `configs` folder on your local computer.
+   - Complete both tables with the required information for each step in your workflow. See the [Excel Template Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Instructions#excel-template-instructions) below for details about each column.
+   - Save your changes.
 
-5. **Run `CUI_Make.py`.**  
-   - Execute this script to generate the Command Line User Interface (CUI) for your workflow, as well as batch scripts based on the values you entered in the Excel spreadsheet.
+3. **Transfer the Completed Excel Spreadsheet to the Configs Folder Using SFTP**  
+   - Use SFTP to upload your modified Excel file to the `configs` directory in your repository.  
+   - Follow these [SFTP Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-sftp) if you need help.
 
-6. **Place your scripts in the `bash_scripts` folder.**  
-   - Ensure all your workflow scripts are located in the `bash_scripts` directory, as shown in the directory structure example below.
-7. **Modify your scripts**  
-   - Review each of your scripts to ensure that all input and output file paths match the directory structure shown below. For example, each script's output should be placed within its designated subfolder (e.g., `/output/A_output`). This organizational structure helps maintain clarity and makes your workflow easier to follow and troubleshoot.
+4. **Rename Your Bash Scripts to Match the Excel Spreadsheet**  
+   - Ensure each Bash script’s filename matches the script name specified in the Excel spreadsheet, ex., `A_Nanoplot_raw.sh`, `B_Filtlong_filt.sh`, etc.
+
+5. **Generate the Configuration and Batch Scripts**  
+   - In the `configs` folder, run:
+     ```
+     python CUI_Make.py
+     ```
+   - This script will:
+     - Generate the `config.sh` file with your chosen variable values.
+     - Update `CUI.py` with your workflow structure and options.
+     - Automatically create output folders for each script step (e.g., `A_output`, `B_output`, etc.) in the appropriate locations.
+
+6. **Modify Your Bash Scripts to Match the Workflow Structure**  
+   - Review each script in the `scripts/bash_scripts` folder.
+   - Update input/output file paths to match the directory structure, placing each script’s output in its designated subfolder (e.g., `/output/A_output`).
+   - To use user-defined variables from the configuration, add the following line at the top of each bash script:
+     ```bash
+     source ./configs/config.sh
+     ```
+     - *Note:* Use `./configs/config.sh` (not `../../configs/config.sh`), since scripts are executed from the main directory via the `CUI.py`.
+   - Follow the template structure described below in this documentation for consistency.
+
+7. **Test Your Scripts**  
+   - After editing each script, run it to confirm that everything works as expected and that there are no errors.
+
+8. **Your Workflow is Ready!**  
+   - After these steps, your workflow can be run and managed easily through the CUI.
+
+---
+
+## (Optional) Using a Container
+
+To make your workflow portable and reproducible across different environments, consider building a container (for example, with Docker or Singularity).  
+*ADD INSTRUCTIONS HERE!!! (Once we learn how to do it...)*
 
 # Structure
 
@@ -123,54 +157,3 @@ Use the following guidelines to fill out each column in both sheets of the provi
 ---
 
 Again, please make sure each field is completed to ensure your CUI is correctly generated.
-
-# Example Usage: Genome Assembly Workflow
-
-Below is a step-by-step example of how to set up and use this workflow for a genome assembly project.
-
----
-
-## Steps
-
-1. **Organize your pipeline into steps**
-   - Break your entire analysis pipeline into logical steps, for example, steps A through H.
-   - Place the corresponding preliminary scripts for each step into the `scripts/bash_scripts` folder.
-   - *Tip:* If you already have scripts from a bioinformatics pipeline, you can copy them here and tailor them to fit this workflow's structure.
-
-2. **Prepare the workflow configuration**
-   - Open the `Workflow_Config.xlsx` excel file located in the `configs` folder on your local computer.
-   - Fill in both tables with the necessary information for your workflow (see the above for details about each column).
-   - Save your changes.
-
-3. **Generate the configuration and batch scripts**
-   - In your repository’s `configs` folder, run the following command:
-     ```
-     python CUI_Make.py
-     ```
-   - This will:
-     - Generate the `config.sh` file with your chosen variable values.
-     - Update `CUI.py` so it is aware of your workflow structure and options.
-     - Automatically create output folders for each script (e.g., `A_output`, `B_output`, etc.) following the correct naming convention.
-
-4. **Modify your Bash scripts for the workflow**
-   - Go to the `scripts/bash_scripts` folder and update your scripts so that input and output paths match the current file structure.
-   - To use user-defined variables from the configuration, add the following line at the top of each Bash script:
-     ```bash
-     source ./configs/config.sh
-     ```
-     - *Note:* Use `./configs/config.sh`, not `../../configs/config.sh`, because scripts will be executed from the main directory via `CUI.py`.
-
-   - Each Bash script should follow the basic template structure described in the documentation.
-
-5. **Test your scripts**
-   - After editing each script, run it to ensure that everything works as expected and there are no errors.
-
-6. **Done!**
-   - Your workflow should now be ready to use via the CUI.
-
----
-
-## (Optional) Using a Container
-
-If you want to make your workflow portable and reproducible across different computing environments, consider creating a container (e.g., using Docker or Singularity).  
-*ADD INSTRUCTIONS HERE!!! (Once we learn how to do it...)*
