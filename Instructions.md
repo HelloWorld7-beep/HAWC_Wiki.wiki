@@ -1,11 +1,23 @@
-# Overall Steps:
-1. To begin, first write your bash scripts. For instance, see the example here `(Add link to example_workflow later)` Divide your workflow in separate scripts, and the user will run one script at a time.
-1. Next, fill in the excel template provided. See below for further instructions.
-1. SFTP your modified excel spreadsheet into the configs folder. [SFTP Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-sftp)
-1. Rename each of your scripts to correspond to the script names from the excel spreadsheet. For instance “A_some_script.sh”.
-1. Run the CUI_Make.py in order to make the CUI for your workflow, as well as the batch scripts depending on your values in the excel spreadsheet.
-1. Place your scripts within the bash_scripts folder, as seen in the directory structure below.
+# Overall Steps
 
+1. **Write your Bash scripts.**  
+   - Begin by creating your workflow scripts. See the example here: `(Add link to example_workflow later)`.
+   - Divide your workflow into separate scripts, with each script handling a specific step. Users will run each script individually.
+
+2. **Fill in the Excel template.**  
+   - Use the provided Excel template to organize your workflow steps. See the instructions below for details on how to complete the template.
+
+3. **Transfer the completed Excel spreadsheet to the configs folder using SFTP.**  
+   - Follow these [SFTP Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-sftp) to upload your modified spreadsheet to the `configs` directory.
+
+4. **Rename your Bash scripts to match the script names specified in the Excel spreadsheet.**  
+   - For example: `A_some_script.sh`, `B_some_script.sh`, etc.
+
+5. **Run `CUI_Make.py`.**  
+   - Execute this script to generate the Command Line User Interface (CUI) for your workflow, as well as batch scripts based on the values you entered in the Excel spreadsheet.
+
+6. **Place your scripts in the `bash_scripts` folder.**  
+   - Ensure all your workflow scripts are located in the `bash_scripts` directory, as shown in the directory structure example below.
 # Structure:
 As you can see below, our template is divided into six main folders. 
 1. **configs**
