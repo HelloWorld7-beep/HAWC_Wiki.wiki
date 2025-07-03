@@ -22,5 +22,5 @@ As you can see below, our template is divided into six main folders.
    1. [Optional]
    1. This is the folder that you can use to contain any tools/packages that need to be downloaded.
 
-# _Tentative_ File Structure
+# `Tentative` File Structure
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/fe374ce9-c036-467f-9b19-4957ca86979d" />
