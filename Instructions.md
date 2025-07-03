@@ -54,7 +54,7 @@ Our template is organized into six main folders, each serving a specific purpose
 This directory structure helps organize your workflow runs, keep input and output data clearly separated, and ensure reproducibility and clarity for you and other users.
 
 # `Tentative` File Structure:
-<img width="250" alt="image" src="https://github.com/user-attachments/assets/fe374ce9-c036-467f-9b19-4957ca86979d" />
+<img width="163" alt="image" src="https://github.com/user-attachments/assets/ab5f1727-79ae-41b6-93c6-152ea620edf3" />
 
 # Excel Template Instructions
 
