@@ -1,7 +1,7 @@
 # Overall Steps:
-1. To begin, first write your bash scripts. For instance, see the example here (Link to example? Or maybe add an image of script below) Divide your workflow in separate scripts, and the user will run one script at a time.
+1. To begin, first write your bash scripts. For instance, see the example here `(Link to example? Or maybe add an image of script below)` Divide your workflow in separate scripts, and the user will run one script at a time.
 1. Next, fill in the excel template provided. See below for further instructions.
-1. SFTP your modified excel spreadsheet into the configs folder. (Add sftp instructions on another page)
+1. SFTP your modified excel spreadsheet into the configs folder. `(Add sftp instructions on another page)`
 1. Rename each of your scripts to correspond to the script names from the excel spreadsheet. For instance “A_some_script.sh”.
 1. Run the CUI_Make.py in order to make the CUI for your workflow, as well as the batch scripts depending on your values in the excel spreadsheet.
 1. Place your scripts within the bash_scripts folder, as seen in the directory structure below.
