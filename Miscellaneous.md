@@ -20,6 +20,6 @@ SFTP (Secure File Transfer Protocol) is a secure method for transferring files b
    ```
 ## Tips:
    - `/local/file/path`: The complete (absolute or relative) path to the file on your local machine. You can get this in Windows by right-clicking a file and choosing the option 'Copy as path'
-   - `/remote/file/path`: The desired destination path on the HPC cluster. You can use the `pwd` command within the SFTP prompt to display the current directory on the remote system, or use the `lpwd` command to display your current local directory.
+   - `/remote/file/path`: The desired destination path on the HPC cluster. You can use the `pwd` command within the SFTP prompt to display the current directory you're in, on the remote system.
 
    - Type `help` within the SFTP prompt to see available commands.
