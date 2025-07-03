@@ -135,11 +135,11 @@ Below is a step-by-step example of how to set up and use this workflow for a gen
 1. **Organize your pipeline into steps**
    - Break your entire analysis pipeline into logical steps, for example, steps A through H.
    - Place the corresponding preliminary scripts for each step into the `scripts/bash_scripts` folder.
-   - *Tip:* If you already have scripts from another workflow, you can copy them here and tailor them to fit this workflow's structure.
+   - *Tip:* If you already have scripts from a bioinformatics pipeline, you can copy them here and tailor them to fit this workflow's structure.
 
 2. **Prepare the workflow configuration**
-   - Open the `Workflow_Config.xlsx` file located in the `configs` folder on your local computer.
-   - Fill in both tables with the necessary information for your workflow (see the [Instructions page](#) for details about each column).
+   - Open the `Workflow_Config.xlsx` excel file located in the `configs` folder on your local computer.
+   - Fill in both tables with the necessary information for your workflow (see the above for details about each column).
    - Save your changes.
 
 3. **Generate the configuration and batch scripts**
