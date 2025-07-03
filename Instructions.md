@@ -123,3 +123,54 @@ Use the following guidelines to fill out each column in both sheets of the provi
 ---
 
 Again, please make sure each field is completed to ensure your CUI is correctly generated.
+
+# Example Usage: Genome Assembly Workflow
+
+Below is a step-by-step example of how to set up and use this workflow for a genome assembly project.
+
+---
+
+## Steps
+
+1. **Organize your pipeline into steps**
+   - Break your entire analysis pipeline into logical steps, for example, steps A through H.
+   - Place the corresponding preliminary scripts for each step into the `scripts/bash_scripts` folder.
+   - *Tip:* If you already have scripts from another workflow, you can copy them here and tailor them to fit this workflow's structure.
+
+2. **Prepare the workflow configuration**
+   - Open the `Workflow_Config.xlsx` file located in the `configs` folder on your local computer.
+   - Fill in both tables with the necessary information for your workflow (see the [Instructions page](#) for details about each column).
+   - Save your changes.
+
+3. **Generate the configuration and batch scripts**
+   - In your repository’s `configs` folder, run the following command:
+     ```
+     python CUI_Make.py
+     ```
+   - This will:
+     - Generate the `config.sh` file with your chosen variable values.
+     - Update `CUI.py` so it is aware of your workflow structure and options.
+     - Automatically create output folders for each script (e.g., `A_output`, `B_output`, etc.) following the correct naming convention.
+
+4. **Modify your Bash scripts for the workflow**
+   - Go to the `scripts/bash_scripts` folder and update your scripts so that input and output paths match the current file structure.
+   - To use user-defined variables from the configuration, add the following line at the top of each Bash script:
+     ```bash
+     source ./configs/config.sh
+     ```
+     - *Note:* Use `./configs/config.sh`, not `../../configs/config.sh`, because scripts will be executed from the main directory via `CUI.py`.
+
+   - Each Bash script should follow the basic template structure described in the documentation.
+
+5. **Test your scripts**
+   - After editing each script, run it to ensure that everything works as expected and there are no errors.
+
+6. **Done!**
+   - Your workflow should now be ready to use via the CUI.
+
+---
+
+## (Optional) Using a Container
+
+If you want to make your workflow portable and reproducible across different computing environments, consider creating a container (e.g., using Docker or Singularity).  
+*ADD INSTRUCTIONS HERE!!! (Once we learn how to do it...)*
