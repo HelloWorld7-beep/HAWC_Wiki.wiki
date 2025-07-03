@@ -52,3 +52,39 @@ This directory structure helps organize your workflow runs, keep input and outpu
 
 # `Tentative` File Structure:
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/fe374ce9-c036-467f-9b19-4957ca86979d" />
+
+# Excel Template Instructions
+
+Use the following guidelines to fill out each column in both sheets of the provided Excel spreadsheet. For each entry (row), please ensure all required columns are completed.
+
+---
+
+## SCRIPT Sheet
+
+| Column          | Description |
+|-----------------|-------------|
+| **Script Letter**      | A unique identifier for your script, such as A, B, C, etc. |
+| **Script Name**        | The name of your script file. For example: `A_smth.sh`, `B_smth.sh`, etc. (Include the Script Letter as a prefix to help with organization.) |
+| **Short Description**  | A very brief description (1–3 words) of what this script does. |
+| **Script Description** | A longer explanation (a few sentences) describing the purpose and function of this script. |
+| **Memory**             | The amount of memory (RAM) to allocate for the batch job running this script. For example: `2GB`. (Default is 2GB unless specified otherwise.) |
+| **Node Num**           | The number of nodes Slurm should allocate for this job. (Default: 1) |
+| **Task Num**           | The number of tasks or processes to run in parallel within this script. (Default: 1) |
+| **Node Name**          | The specific node type or partition to use for this job (e.g., `highmem`, `shared`, etc.). |
+| **Time**               | The maximum allowed run time for your script, in the format `hh:mm:ss` (hours:minutes:seconds). For example: `01:00:50`. |
+
+---
+
+## VARIABLES Sheet
+
+| Column          | Description |
+|-----------------|-------------|
+| **Script Letter**      | The unique script identifier (A, B, C, etc.) that this variable belongs to. |
+| **Config Variable**    | The variable name that the user can modify for this script. Each variable name must be unique. (Tip: Prefix with the script letter, e.g., `a_somevar`, `b_somevar`, to help track and ensure uniqueness.) |
+| **Data Type**          | The type of value this variable accepts: enter `S` for string or `I` for integer. |
+| **Default Value**      | The default value assigned to this variable. |
+| **Var Description**    | A brief explanation of what this variable is and why a user might want to change it. |
+
+---
+
+Please ensure each field is completed accurately to ensure correct generation and execution of your workflow.
