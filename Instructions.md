@@ -64,12 +64,12 @@ Use the following guidelines to fill out each column in both sheets of the provi
 | Column          | Description |
 |-----------------|-------------|
 | **Script Letter**      | A unique identifier for your script, such as A, B, C, etc. |
-| **Script Name**        | The name of your script file. For example: `A_smth.sh`, `B_smth.sh`, etc. (Include the Script Letter as a prefix to help with organization.) |
-| **Short Description**  | A very brief description (1–3 words) of what this script does. |
+| **Script Name**        | The name of your script file. For example: `A_some_script.sh`, `B_some_script.sh`, etc. (Include the Script Letter as a prefix to help with organization.) |
+| **Short Description**  | A very brief description (suggested 1–3 words) of what this script does. |
 | **Script Description** | A longer explanation (a few sentences) describing the purpose and function of this script. |
-| **Memory**             | The amount of memory (RAM) to allocate for the batch job running this script. For example: `2GB`. (Default is 2GB unless specified otherwise.) |
-| **Node Num**           | The number of nodes Slurm should allocate for this job. (Default: 1) |
-| **Task Num**           | The number of tasks or processes to run in parallel within this script. (Default: 1) |
+| **Memory**             | The amount of memory to allocate for the batch job running this script. (Default is '2' i.e. 2GB) |
+| **Node Num**           | The number of nodes Slurm should allocate for this job. (Default: '1') |
+| **Task Num**           | The number of tasks or processes to run in parallel within this script. (Default: '1') |
 | **Node Name**          | The specific node type or partition to use for this job (e.g., `highmem`, `shared`, etc.). |
 | **Time**               | The maximum allowed run time for your script, in the format `hh:mm:ss` (hours:minutes:seconds). For example: `01:00:50`. |
 
@@ -87,4 +87,4 @@ Use the following guidelines to fill out each column in both sheets of the provi
 
 ---
 
-Please ensure each field is completed accurately to ensure correct generation and execution of your workflow.
+Again, please make sure each field is completed to ensure your CUI is correctly generated.
