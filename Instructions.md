@@ -23,34 +23,4 @@ As you can see below, our template is divided into six main folders.
    1. This is the folder that you can use to contain any tools/packages that need to be downloaded.
 
 # _Tentative_ File Structure
-.
-├── configs
-│   ├── config.sh
-│   ├── CUI_utils.py
-│   └── CUI_Write_Batch_Scripts.py
-├── CUI.py
-├── input
-│   └── testRun
-│       └── some_data
-├── output
-│   └── testRun
-│       ├── A_output
-│       │   └── someoutput.txt
-│       ├── B_output
-│       │   └── someoutput.txt
-│       └── C_output
-│           └── someoutput.txt
-├── references
-│   └── ex_human_ref_genome
-├── scripts
-│   ├── bash_scripts
-│   │   ├── A_some_script.sh
-│   │   ├── B_some_script.sh
-│   │   └── C_some_script.sh
-│   ├── batch_scripts
-│   │   ├── batch_run_A.sh
-│   │   ├── batch_run_B.sh
-│   │   └── batch_run_C.sh
-│   └── logs
-└── tools
-    └── some_package
+<img width="139" alt="image" src="https://github.com/user-attachments/assets/fe374ce9-c036-467f-9b19-4957ca86979d" />
