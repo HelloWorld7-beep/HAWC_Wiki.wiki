@@ -8,5 +8,7 @@ This is a walkthrough of the console user interface that's generated from the ex
 <img width="929" alt="image" src="https://github.com/user-attachments/assets/3ff43239-cad7-4b09-a8fd-2ddcf33ea1a0" />
 3. Once the user clicks on a script, for example "General Variables", they will be taken to a page where they can enter values for each changeable variable. In order to change a variable, the user should type something into the input box, then hit enter. If the user needs help, there is a [Help] button for each option, which can be modified via the Excel spreadsheet. They can hit the [Back] button below to return to the previous page, or hit q to quit the CUI completely.
 <img width="930" alt="image" src="https://github.com/user-attachments/assets/41802729-f525-416a-a9d0-8f2704908cd8" />
-4. 
+4. If the user clicks "View Current Config Choices" instead, they will be able to view the entire config.sh file with all the modifiable variables, chosen by the workflow creator via the Excel spreadsheet.
+<img width="932" alt="image" src="https://github.com/user-attachments/assets/e58c7c91-5d27-4200-8786-3d42c2d58249" />
+5. 
 
