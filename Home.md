@@ -1,4 +1,4 @@
-## Welcome to the 'Some Name (SN)' wiki!
+**Welcome to the 'Some Name (SN)' wiki!**
 
 # What is `Some Name (SN)`
 SN is a template and toolkit for building your own bioinformatics workflows to be used with High Performance Computing (HPC) systems.  
