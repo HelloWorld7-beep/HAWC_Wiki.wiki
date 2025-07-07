@@ -1,0 +1,4 @@
+- Home
+- [Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Instructions#overall-steps-example-usage-with-genome-assembly-workflow)
+- File Structure
+- CUI Walkthrough
