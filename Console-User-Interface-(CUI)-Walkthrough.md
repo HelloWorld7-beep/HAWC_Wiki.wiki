@@ -7,7 +7,7 @@ This is a walkthrough of the console user interface that's generated from the ex
 
 <img width="931" alt="image" src="https://github.com/user-attachments/assets/ab9cf2df-433e-48b7-8ff9-1b1027cb8465" />
 _[Image showing the main menu page and all the options]_
-
+   
 **2. Next, once the user clicks the 'Modify Script Variables' button, it will bring them to this 'Variable Configuration Menu'. This is where they choose a script to customize, i.e. changing the variables within the config file.**
 <img width="929" alt="image" src="https://github.com/user-attachments/assets/3ff43239-cad7-4b09-a8fd-2ddcf33ea1a0" />
 _[Image showing the menu with all the variable configuration page choices]_
