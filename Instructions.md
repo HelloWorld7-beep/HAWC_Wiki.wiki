@@ -4,25 +4,28 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
 
 ---
 
-1. **Organize and Write Your Bash Scripts**  
+1. **Setup**
+   - First, clone this repository. Instructions here: [How to git clone](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-git-clone) 
+   - Look over the structure of the template.
+2. **Organize and Write Your Bash Scripts**  
    - Break your entire analysis pipeline into logical steps (ex. steps A through H).
    - Write a separate Bash script for each step. See the example here: `(Add link to example_workflow later)`.
    - Place each script in the `scripts/bash_scripts` folder.
    - *Tip:* If you already have scripts from a bioinformatics pipeline, you can copy them here and adapt them to fit this workflow's structure.
 
-2. **Fill in the Excel Template (Workflow_Config.xlsx)**  
+3. **Fill in the Excel Template (Workflow_Config.xlsx)**  
    - Open the `Workflow_Config.xlsx` file located in the `configs` folder on your local computer.
    - Complete both tables with the required information for each step in your workflow. See the [Excel Template Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Instructions#excel-template-instructions) below for details about each column.
    - Save your changes.
 
-3. **Transfer the Completed Excel Spreadsheet to the Configs Folder Using SFTP**  
+4. **Transfer the Completed Excel Spreadsheet to the Configs Folder Using SFTP**  
    - Use SFTP to upload your modified Excel file to the `configs` directory in your repository.  
    - Follow these [SFTP Instructions](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-sftp) if you need help.
 
-4. **Rename Your Bash Scripts to Match the Excel Spreadsheet**  
+5. **Rename Your Bash Scripts to Match the Excel Spreadsheet**  
    - Ensure each Bash script’s filename matches the script name specified in the Excel spreadsheet, ex., `A_Nanoplot_raw.sh`, `B_Filtlong_filt.sh`, etc.
 
-5. **Generate the Configuration and Batch Scripts**  
+6. **Generate the Configuration and Batch Scripts**  
    - In the `configs` folder, run:
      ```
      python CUI_Make.py
@@ -32,7 +35,7 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
      - Update `CUI.py` with your workflow structure and options.
      - Automatically create output folders for each script step (e.g., `A_output`, `B_output`, etc.) in the appropriate locations.
 
-6. **Modify Your Bash Scripts to Match the Workflow Structure**  
+7. **Modify Your Bash Scripts to Match the Workflow Structure**  
    - Review each script in the `scripts/bash_scripts` folder.
    - Update input/output file paths to match the directory structure, placing each script’s output in its designated subfolder (e.g., `/output/A_output`).
    - To use user-defined variables from the configuration, add the following line at the top of each bash script:
@@ -42,10 +45,10 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
      - *Note:* Use `./configs/config.sh` (not `../../configs/config.sh`), since scripts are executed from the main directory via the `CUI.py`.
    - Follow the template structure described below in this documentation for consistency.
 
-7. **Test Your Scripts**  
+8. **Test Your Scripts**  
    - After editing each script, run it to confirm that everything works as expected and that there are no errors.
 
-8. **Your Workflow is Ready!**  
+9. **Your Workflow is Ready!**  
    - After these steps, your workflow can be run and managed easily through the CUI.
 
 ---
