@@ -23,3 +23,14 @@ SFTP (Secure File Transfer Protocol) is a secure method for transferring files b
    - `/remote/file/path`: The desired destination path on the HPC cluster. You can use the `pwd` command within the SFTP prompt to display the current directory you're in, on the remote system.
 
    - Type `help` within the SFTP prompt to see available commands.
+
+# How to Git Clone:
+Git clone is when you "clone" or make a copy of some GitHub repository into your local system. It is used so that you can use and modify code without needing permissions for the original repository.
+
+## Steps:
+1. Go to the command line window.
+2. Go to your in HPC this is reached by doing `ssh x-yourusername@anvil.rcac.purdue.edu.`
+3. Change to whichever folder you would like to keep this repository in, by using `cd <some/folder/path>`
+4. Type `git clone <githublink>`, where <githublink> is the link you get by going to the GitHub page, clicking the green Code button, then copying the HTTPS link. See below:
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/9eb2ccd9-6d7e-4546-87b2-da048a4fdadc" />
+5. Done!
