@@ -93,36 +93,36 @@ This directory structure helps organize your workflow runs, keep input and outpu
 # `Tentative` File Structure:
 ```
 .
-├── configs
-│   ├── config.sh
-│   ├── CUI_utils.py
-│   └── CUI_Write_Batch_Scripts.py
-├── CUI.py
-├── input
-│   └── testRun
-│       └── some_data
-├── output
-│   └── testRun
-│       ├── A_output
-│       │   └── someoutput.txt
-│       ├── B_output
-│       │   └── someoutput.txt
-│       └── C_output
-│           └── someoutput.txt
-├── references
-│   └── ex_human_ref_genome
-├── scripts
-│   ├── bash_scripts
-│   │   ├── A_some_script.sh
-│   │   ├── B_some_script.sh
-│   │   └── C_some_script.sh
-│   ├── batch_scripts
-│   │   ├── batch_run_A.sh
-│   │   ├── batch_run_B.sh
-│   │   └── batch_run_C.sh
-│   └── logs
-└── tools
-    └── some_package
+├── 🗁 configs
+│   ├── 🗎 config.sh
+│   ├── 🗎 CUI_utils.py
+│   └── 🗎 CUI_Write_Batch_Scripts.py
+├── 🗁 CUI.py
+├── 🗁 input
+│   └── 🗁 testRun
+│       └── 🗎 some_data
+├── 🗁 output
+│   └── 🗁 testRun
+│       ├── 🗁 A_output
+│       │   └── 🗎 someoutput.txt
+│       ├── 🗁 B_output
+│       │   └── 🗎 someoutput.txt
+│       └── 🗁 C_output
+│           └── 🗎 someoutput.txt
+├── 🗁 references
+│   └── 🗎 ex_human_ref_genome
+├── 🗁 scripts
+│   ├── 🗁 bash_scripts
+│   │   ├── 🗎 A_some_script.sh
+│   │   ├── 🗎 B_some_script.sh
+│   │   └── 🗎 C_some_script.sh
+│   ├── 🗁 batch_scripts
+│   │   ├── 🗎 batch_run_A.sh
+│   │   ├── 🗎 batch_run_B.sh
+│   │   └── 🗎 batch_run_C.sh
+│   └── 🗎 logs
+└── 🗁 tools
+    └── 🗎 some_package
 ```
 
 # Excel Template Instructions
