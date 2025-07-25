@@ -96,7 +96,9 @@ This directory structure helps organize your workflow runs, keep input and outpu
 ├── 🗁 configs
 │   ├── 🗎 config.sh
 │   ├── 🗎 CUI_utils.py
-│   └── 🗎 CUI_Write_Batch_Scripts.py
+│   ├── 🗎 CUI_Make.py
+│   ├── 🗎 CUI_Write_Batch_Scripts.py
+│   └── 🗎 Workflow_Config.xlsx
 ├── 🗁 CUI.py
 ├── 🗁 input
 │   └── 🗁 testRun
