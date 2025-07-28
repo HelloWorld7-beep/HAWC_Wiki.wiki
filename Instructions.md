@@ -164,8 +164,8 @@ Use the following guidelines to fill out each column in both sheets of the provi
 
 | Column          | Description |
 |-----------------|-------------|
-| **Config Variable**      | The name of any variable from the VARIABLES sheet that the creator wants to make into a dropdown variable, |
-| **Choice**    | One option for the dropdown menu for this variable. To have more than one option, fill in another row with the same variable and a different option, |
+| **Config Variable**      | The name of any variable from the VARIABLES sheet that the creator wants to make into a dropdown variable. |
+| **Choice**    | One option for the dropdown menu for this variable. To have more than one option, fill in another row with the same variable and a different option. |
 
 ---
 
