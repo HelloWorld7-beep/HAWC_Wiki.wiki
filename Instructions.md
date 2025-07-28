@@ -141,7 +141,6 @@ Use the following guidelines to fill out each column in both sheets of the provi
 | **Script Name**        | The name of your script file. For example: `A_some_script.sh`, `B_some_script.sh`, etc. (Include the Script Letter as a prefix to help with organization.) |
 | **Short Description**  | A very brief description (suggested 1–3 words) of what this script does. |
 | **Script Description** | A longer explanation (a few sentences) describing the purpose and function of this script. |
-| **Memory**             | The amount of memory to allocate for the batch job running this script. (Default is '2' i.e. 2GB) |
 | **Node Num**           | The number of nodes Slurm should allocate for this job. (Default: '1') |
 | **Task Num**           | The number of tasks or processes to run in parallel within this script. (Default: '1') |
 | **Node Name**          | The specific node type or partition to use for this job (e.g., `highmem`, `shared`, etc.). |
@@ -158,6 +157,15 @@ Use the following guidelines to fill out each column in both sheets of the provi
 | **Data Type**          | The type of value this variable accepts: enter `S` for string or `I` for integer. |
 | **Default Value**      | The default value assigned to this variable. |
 | **Var Description**    | A brief explanation of what this variable is and why a user might want to change it. |
+
+---
+
+## DROPDOWN VARIABLES Sheet
+
+| Column          | Description |
+|-----------------|-------------|
+| **Config Variable**      | The name of any variable from the VARIABLES sheet that the creator wants to make into a dropdown variable, |
+| **Choice**    | One option for the dropdown menu for this variable. To have more than one option, fill in another row with the same variable and a different option, |
 
 ---
 
