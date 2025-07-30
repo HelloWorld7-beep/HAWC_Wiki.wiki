@@ -210,7 +210,7 @@ NanoPlot \
    * Note: Every file path in the bash scripts should be written relative to the location of the CUI.py, since the user will be using the CUI.py to run the scripts.
 * [3] These lines are for loading software packages and their dependencies into the current environment. 
    * In other words, it allows the user to use those packages in the current script. 
-   * If a module does not exist on the creator's HPC system (ADD LINK HERE), then they should look into use Apptainer, formerly called Singularity (ADD LINK HERE). We suggest using Biocontainers in particular.
+   * If a module does not exist on the creator's HPC system (ADD LINK HERE), then they should look into using Apptainer, formerly called Singularity (ADD LINK HERE). We suggest using Biocontainers in particular.
    * As you can see, since we're using nanoplot in this script then we're loading the nanoplot module.
 * [4] Here are some file paths that we defined as variables for readability. This step is optional.
    * Again, for creators please make sure you write file paths relative to the CUI.py in order to run each job using the CUI.py
