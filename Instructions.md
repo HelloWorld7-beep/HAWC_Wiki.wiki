@@ -173,7 +173,8 @@ Again, please make sure each field is completed to ensure your CUI is correctly 
 
 # Example Bash Script
 
-## Example (`A_Nanoplot_raw.sh` from HPC-General-Template/example_workflow/scripts/bash_scripts/)
+## Example 
+(`A_Nanoplot_raw.sh` from HPC-General-Template/example_workflow/scripts/bash_scripts/)
 
 ```
 #!/bin/bash #[1]
