@@ -210,4 +210,11 @@ NanoPlot \
    * Note: Every file path in the bash scripts should be written relative to the location of the CUI.py, since the user will be using the CUI.py to run the scripts.
 * [3] These lines are for loading software packages and their dependencies into the current environment. 
    * In other words, it allows the user to use those packages in the current script. 
-   * If a module does not exist on the creator's HPC system, then they should look into use Apptainer. We suggest using 
+   * If a module does not exist on the creator's HPC system (ADD LINK HERE), then they should look into use Apptainer, formerly called Singularity (ADD LINK HERE). We suggest using Biocontainers in particular.
+   * As you can see, since we're using nanoplot in this script then we're loading the nanoplot module.
+* [4] Here are some file paths that we defined as variables for readability. This step is optional.
+   * Again, for creators please make sure you write file paths relative to the CUI.py in order to run each job using the CUI.py
+* [5] This is the actual command that's being run on the data.
+   * SLURM_CPUS_ON_NODE is the environmental variable set by Slurm that specifies the number of CPUs allocated to each task within a job. This is not mandatory for every script.
+   * As you can see, there are various variables used within the Nanoplot command such as ${curr_ID}, ${a_plots}, and ${a_dpi}. These are all variables that the user can change, and were defined through the `source` command and `config.sh` script. 
+      * It is suggested for creators that they name the variables for each script with the letter of that script appended in the front, for organizational purposes. Ex. a_<smth>, b_<smth>, c_<smth>. Although this is not mandatory, as you can name variables whatever you want, as long as they are unique.
