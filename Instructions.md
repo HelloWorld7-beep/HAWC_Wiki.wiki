@@ -55,7 +55,7 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
 
 ## (Optional) Using a Container
 
-To make your workflow portable and reproducible across different environments, consider building a container (for example, with Docker or Singularity). [Instructions (For Biocontainer)](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-apptainer-with-biocontainers)
+To make your workflow portable and reproducible across different environments, consider using a container (for example, with Docker or Singularity). [Instructions (For Biocontainer)](https://github.com/HelloWorld7-beep/Wiki_Test/wiki/Miscellaneous#how-to-use-apptainer-with-biocontainers)
 
 # Structure
 
