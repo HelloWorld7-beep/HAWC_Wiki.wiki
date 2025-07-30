@@ -56,7 +56,7 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
 ## (Optional) Using a Container
 
 To make your workflow portable and reproducible across different environments, consider building a container (for example, with Docker or Singularity).  
-*ADD INSTRUCTIONS HERE!!! (Once we learn how to do it...)*
+*ADD INSTRUCTIONS HERE!!! (For Biocontainer)
 
 # Structure
 
