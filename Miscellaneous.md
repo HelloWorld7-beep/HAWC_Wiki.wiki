@@ -37,13 +37,13 @@ Git clone is when you "clone" or make a copy of some GitHub repository into your
 
 # How to Check if Your Module Exists
 
-To check if the module (package) you want to use exists in your HPC system, run the command `module spider <somename>`. For example, if I wanted to use the Nanoplot module, I would go to the command-line and write `module spider nanoplot`.
+To check if the module (package) you want to use exists in your HPC system, run the command `module spider <somename>`. For example, if you wanted to use the Nanoplot module, you would go to the command-line and write `module spider nanoplot`.
 
 This will then either give you a list of existing versions of your package, or tell you that it doesn't exist. If it doesn't exist as a module in the system then you cannot `ml` or `module load` it into your environment. In this case, see below for how to use Apptainer (i.e. Singularity) for containers.
 
 # How to Use Apptainer (with Biocontainers)
 
-1. To begin, download (pull) the container image. We suggest that you use Biocontainers to find an image to pull, since it's a great open-source resource for bioinformatics related containers. In this case, go to the website and find the package you want to use. For nanoplot, you would go to this page: https://biocontainers.pro/tools/nanoplot. 
+1. To begin, download (pull) the container image. We suggest that you use Biocontainers to find an image to pull, since it's a convenient open-source resource for bioinformatics related containers. In this case, go to the website and find the package you want to use. For nanoplot, you would go to this page: https://biocontainers.pro/tools/nanoplot. 
 
 2. On the page, go to the section shown in the image:
 <img width="524" height="114" alt="image" src="https://github.com/user-attachments/assets/fc935fc2-1edc-44dc-a92c-2c71decf1115" />
