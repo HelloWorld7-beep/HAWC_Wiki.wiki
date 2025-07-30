@@ -43,4 +43,27 @@ This will then either give you a list of existing versions of your package, or t
 
 # How to Use Apptainer (with Biocontainers)
 
-ADD MORE HERE
+1. To begin, download (pull) the container image. We suggest that you use Biocontainers to find an image to pull, since it's a great open-source resource for bioinformatics related containers. In this case, go to the website and find the package you want to use. For nanoplot, you would go to this page: https://biocontainers.pro/tools/nanoplot. 
+
+2. On the page, go to the section shown in the image:
+<img width="524" height="114" alt="image" src="https://github.com/user-attachments/assets/a8d0e784-e0b4-44ec-ac21-12ccfebe0d2f" />
+
+3. Then, we would use this command: `apptainer pull docker://quay.io/biocontainers/nanoplot:1.44.1--pyhdfd78af_0`, replacing `nanoplot:1.44.1--pyhdfd78af_0` with your image name.
+
+   1. And this would download that image to whichever folder you're in currently.
+
+4. Now, you can write a command using this container like the example below, with `apptainer exec <imagepath>` appended in front. And this will run your code without needing a pre-made module!
+```
+#Run NanoPlot using Apptainer from BioContainers
+apptainer exec \
+  ./images/nanoplot_1.44.1--pyhdfd78af_0.sif \
+  NanoPlot \
+    --threads "${SLURM_CPUS_ON_NODE}" \
+    --verbose \
+    --outdir "${raw_data_folder}" \
+    --prefix "${curr_ID}_" \
+    --plots "${a_plots}" \
+    --N50 \
+    --dpi "${a_dpi}" \
+    --fastq "${raw_data_file}"
+```
