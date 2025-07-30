@@ -170,3 +170,44 @@ Use the following guidelines to fill out each column in both sheets of the provi
 ---
 
 Again, please make sure each field is completed to ensure your CUI is correctly generated.
+
+# Example Bash Script
+
+## Example (`A_Nanoplot_raw.sh` from `HPC-General-Template/example_workflow/scripts/bash_scripts/`)
+
+```
+#!/bin/bash #[1]
+
+#[2]
+source ./configs/config.sh
+
+#[3]
+ml --force purge #Force unload all modules
+ml biocontainers #Load biocontainers
+ml nanoplot #Load nanoplot
+
+#[4]
+raw_data_file=./input/${curr_ID}/*
+raw_data_filename=$(basename ${raw_data_file})
+output_dir=./output/${curr_ID}/A_output
+
+#[5]
+NanoPlot \
+   --threads ${SLURM_CPUS_ON_NODE} \
+   --verbose \
+   --outdir ${output_dir} \
+   --prefix ${curr_ID}_ \
+   --plots ${a_plots} \
+   --N50 \
+   --dpi ${a_dpi} \
+   --fastq ${raw_data_file}
+```
+
+* [1] To begin, this "shebang" header is needed to tell the shell which interpreter to run.
+* [2] Next, this line should be kept as is. It is a shell command that's used to read and execute commands from a file in the current shell environment.
+   * In other words, this line allows you to use the variables defined within the `HPC-General-Template/configs/config.sh` file. 
+      * Again, these are the variables the user can modify with the CUI.py, and that the creator has defined with the `Workflow_Config.xlsx` VARIABLES sheet.
+   * Note: Every file path in the bash scripts should be written relative to the location of the CUI.py, since the user will be using the CUI.py to run the scripts.
+* [3] These lines are for loading software packages and their dependencies into the current environment. 
+   * In other words, it allows the user to use those packages in the current script. 
+   * If a module does not exist on the creator's HPC system, then they should look into use Apptainer. We suggest using 
