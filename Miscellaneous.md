@@ -34,3 +34,11 @@ Git clone is when you "clone" or make a copy of some GitHub repository into your
 4. Type `git clone <githublink>`, where <githublink> is the link you get by going to the GitHub page, clicking the green Code button, then copying the HTTPS link. See below:
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/9eb2ccd9-6d7e-4546-87b2-da048a4fdadc" />
 5. Done!
+
+# How to Use Apptainer (with Biocontainers)
+
+ADD MORE HERE
+
+# How to Check if Your Module Exists
+
+ADD MORE HERE (module spider, etc)
