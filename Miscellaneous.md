@@ -35,10 +35,12 @@ Git clone is when you "clone" or make a copy of some GitHub repository into your
 <img width="959" alt="image" src="https://github.com/user-attachments/assets/9eb2ccd9-6d7e-4546-87b2-da048a4fdadc" />
 5. Done!
 
+# How to Check if Your Module Exists
+
+To check if the module (package) you want to use exists in your HPC system, run the command `module spider <somename>`. For example, if I wanted to use the Nanoplot module, I would go to the command-line and write `module spider nanoplot`.
+
+This will then either give you a list of existing versions of your package, or tell you that it doesn't exist. If it doesn't exist as a module in the system then you cannot `ml` or `module load` it into your environment. In this case, see below for how to use Apptainer (i.e. Singularity) for containers.
+
 # How to Use Apptainer (with Biocontainers)
 
 ADD MORE HERE
-
-# How to Check if Your Module Exists
-
-ADD MORE HERE (module spider, etc)
