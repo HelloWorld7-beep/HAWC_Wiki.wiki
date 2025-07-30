@@ -46,7 +46,7 @@ This will then either give you a list of existing versions of your package, or t
 1. To begin, download (pull) the container image. We suggest that you use Biocontainers to find an image to pull, since it's a great open-source resource for bioinformatics related containers. In this case, go to the website and find the package you want to use. For nanoplot, you would go to this page: https://biocontainers.pro/tools/nanoplot. 
 
 2. On the page, go to the section shown in the image:
-<img width="524" height="114" alt="image" src="https://github.com/user-attachments/assets/a8d0e784-e0b4-44ec-ac21-12ccfebe0d2f" />
+<img width="524" height="114" alt="image" src="https://github.com/user-attachments/assets/fc935fc2-1edc-44dc-a92c-2c71decf1115" />
 
 3. Then, we would use this command: `apptainer pull docker://quay.io/biocontainers/nanoplot:1.44.1--pyhdfd78af_0`, replacing `nanoplot:1.44.1--pyhdfd78af_0` with your image name.
 
