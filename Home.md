@@ -4,7 +4,7 @@ As more biological research shifts to computational (in silico) methods rather t
 
 # What problem does SN solve?
 While there are established workflow managers like Nextflow and Snakemake, these tools generally require users to be comfortable with the Linux command line and can be challenging for HPC beginners to adapt or run.  
-Additionally, even experienced command-line users must learn new domain-specific languages (DSLs), such as Groovy for Nextflow and Python for Snakemake in order to fully utilize these tools.
+Additionally, even experienced command-line users must learn new domain-specific languages (DSLs), such as Groovy for Nextflow in order to fully utilize these tools.
 
 # How does SN solve these problems?
 SN generates a simple Urwid Console User Interface (CUI) so that the user of your workflow never needs to use the command line to run scripts, change their command parameters, or view/cancel running jobs.
