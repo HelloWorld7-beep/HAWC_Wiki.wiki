@@ -1,6 +1,6 @@
 # Overall Steps: Example Usage with Genome Assembly Workflow
 
-Below is a step-by-step guide for setting up and using this workflow, using genome assembly as an example `(ADD LINK to example_workflow)`. Follow these steps to ensure your workflow is organized, reproducible, and easy to use.
+Below is a step-by-step guide for setting up and using this workflow, using genome assembly as an [example](https://github.com/HelloWorld7-beep/HAWC/tree/main/example_workflow). Follow these steps to ensure your workflow is organized, reproducible, and easy to use.
 
 ---
 
