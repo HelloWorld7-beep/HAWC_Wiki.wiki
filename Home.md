@@ -1,5 +1,6 @@
 # What is HAWC?
-HAWCis a template and toolkit for building your own bioinformatics workflows to be used with High Performance Computing (HPC) systems.  
+
+HPC Application for Workflow Creation (HAWC) is a template and toolkit for building your own bioinformatics workflows to be used with High Performance Computing (HPC) systems.  
 As more biological research shifts to computational (in silico) methods rather than experimental work, it's increasingly important to have organized, reproducible workflows.
 
 # What problem does HAWC solve?
