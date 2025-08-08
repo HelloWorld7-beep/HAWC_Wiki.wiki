@@ -34,6 +34,7 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
      - Generate the `config.sh` file with your chosen variable values.
      - Update `CUI.py` with your workflow structure and options.
      - Automatically create output folders for each script step (e.g., `A_output`, `B_output`, etc.) in the appropriate locations.
+   - ***Note that if you do not have openpyxl or pandas, you may need to `pip install pandas` or `pip install openpyxl`
 
 7. **Modify Your Bash Scripts to Match the Workflow Structure**  
    - Review each script in the `scripts/bash_scripts` folder.
@@ -89,7 +90,7 @@ Our template is organized into six main folders, each serving a specific purpose
 
 This directory structure helps organize your workflow runs, keep input and output data clearly separated, and ensure reproducibility and clarity for you and other users.
 
-# `Tentative` File Structure:
+# File Structure:
 ```
 .
 ├── 🗁 configs
