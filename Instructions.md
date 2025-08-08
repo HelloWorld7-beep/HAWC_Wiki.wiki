@@ -9,7 +9,7 @@ Below is a step-by-step guide for setting up and using this workflow, using geno
    - Look over the structure of the template.
 2. **Organize and Write Your Bash Scripts**  
    - Break your entire analysis pipeline into logical steps (ex. steps A through H).
-   - Write a separate Bash script for each step. See the example here: `(Add link to example_workflow later)`.
+   - Write a separate Bash script for each step. See the example here: [link](https://github.com/HelloWorld7-beep/HAWC/tree/main/example_workflow).
    - Place each script in the `scripts/bash_scripts` folder.
    - *Tip:* If you already have scripts from a bioinformatics pipeline, you can copy them here and adapt them to fit this workflow's structure.
 
